@@ -9,4 +9,3 @@ Google アラート（15トピック）の最新記事を AI 要約・音声化�
 - `alexa.json` — Amazon Alexa フラッシュニューススキル用 JSON フィード
 - `cover.png` — Podcast カバーアート（1400×1400px）
 
-※本リポジトリの配信ファイルは Google Apps Script (`podcast-googleAlerts`) により毎日自動更新されます。
